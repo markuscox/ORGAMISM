@@ -3,5 +3,5 @@
   "cipher": "Fernet-AES128-CBC-HMAC-SHA256",
   "backend": "cryptography.fernet",
   "file_count": 2,
-  "ciphertext_sha256": "445472e192a73b533bfff731e655dcb353aa174b26e5cfa31723d3f165bec86a"
+  "ciphertext_sha256": "cd5852d40096478bbcea7267fe4e908e200a7538dc7a49c65792c335a2e5c9c8"
 }
